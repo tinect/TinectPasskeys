@@ -1,5 +1,14 @@
 # Passkeys for Shopware 6
 
+> [!WARNING]
+> **This plugin is discontinued and gets no further updates.**
+> Please use [Customer login: passkeys, social login & 2FA](https://github.com/tinect/TinectStorefrontLoginMethods) (`tinect/storefront-login-methods`)
+> instead. It contains everything of this plugin, plus social login and two-factor authentication for customers.
+>
+> Switching keeps your data: when the new plugin is activated, it copies the passkeys, the password login settings and the mail templates and flows of this plugin
+> once, without changing or deleting anything of this plugin. See
+> [Switching from the single plugins](https://github.com/tinect/TinectStorefrontLoginMethods#-switching-from-the-single-plugins).
+
 Let your customers log in to the storefront with passkeys (WebAuthn / FIDO2) — using fingerprint, face recognition or
 their device PIN instead of a password.
 The plugin is compatible with Shopware 6.7 and PHP 8.2 and higher.

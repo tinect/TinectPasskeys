@@ -1,6 +1,6 @@
 {
     "name": "tinect/passkeys",
-    "description": "Passkey (WebAuthn) login for storefront customers",
+    "description": "Discontinued, use tinect/storefront-login-methods. Passkey (WebAuthn) login for storefront customers",
     "type": "shopware-platform-plugin",
     "license": "MIT",
     "version": "1.6.0",
@@ -17,8 +17,8 @@
             "en-GB": "Passkeys"
         },
         "description": {
-            "de-DE": "Kunden melden sich im Storefront per Passkey (WebAuthn) statt mit Passwort an, verwalten ihre Passkeys im Kundenkonto und werden per E-Mail über Änderungen informiert.",
-            "en-GB": "Let customers log in to the storefront with passkeys (WebAuthn) instead of a password, manage their passkeys in the account and get notified by e-mail about changes."
+            "de-DE": "Eingestellt – bitte nutzen Sie das Plugin „Kunden-Login: Passkeys, Social Login & 2FA“ (tinect/storefront-login-methods). Kunden melden sich im Storefront per Passkey (WebAuthn) statt mit Passwort an, verwalten ihre Passkeys im Kundenkonto und werden per E-Mail über Änderungen informiert.",
+            "en-GB": "Discontinued – please use the plugin \"Customer login: passkeys, social login & 2FA\" (tinect/storefront-login-methods). Let customers log in to the storefront with passkeys (WebAuthn) instead of a password, manage their passkeys in the account and get notified by e-mail about changes."
         },
         "manufacturerLink": {
             "de-DE": "https://github.com/tinect",
@@ -45,5 +45,6 @@
             "docker run --rm -v $(pwd):/ext shopware/shopware-cli:latest extension validate --check-against highest --full /ext"
         ],
         "format": "docker run --rm -v $(pwd):/ext shopware/shopware-cli:latest extension format /ext"
-    }
+    },
+    "abandoned": "tinect/storefront-login-methods"
 }
