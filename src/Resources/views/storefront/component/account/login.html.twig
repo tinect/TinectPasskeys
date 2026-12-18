@@ -9,6 +9,7 @@
             loginUrl: path('frontend.tinect-passkeys.login'),
             errorMessage: 'tinect-passkeys.login.error'|trans|striptags,
             notAllowedMessage: 'tinect-passkeys.login.errorNotAllowed'|trans|striptags,
+            conditional: not (page.extensions.tinectPasskeysLogin.skipConditional ?? false),
         } %}
 
         <div class="tinect-passkey-login mt-3 d-none"

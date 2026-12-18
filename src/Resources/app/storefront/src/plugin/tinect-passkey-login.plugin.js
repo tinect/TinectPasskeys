@@ -23,6 +23,9 @@ export default class TinectPasskeyLoginPlugin extends window.PluginBaseClass {
         /** Fallback message if the server does not return one */
         errorMessage: '',
 
+        /** Offer the passkey through the autofill; off right after a logout */
+        conditional: true,
+
         /** Selector for the button starting the passkey login */
         buttonSelector: '.tinect-passkey-login-button',
 
@@ -51,6 +54,7 @@ export default class TinectPasskeyLoginPlugin extends window.PluginBaseClass {
 
     async _startConditionalLogin() {
         if (
+            !this.options.conditional ||
             !this._form?.querySelector('input[autocomplete~="webauthn"]') ||
             !(await isConditionalMediationAvailable())
         ) {
